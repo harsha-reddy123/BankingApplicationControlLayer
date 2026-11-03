@@ -100,6 +100,7 @@ Scenario files: `bacl-scenarios/src/main/resources/scenarios/<CATEGORY>/<ID>.yam
 - When implementing `ClaudeJudge` (M5), check the current Anthropic Java SDK docs and model IDs rather than relying on memory; record the model version in every run's results.
 - Docker is **not** installed; needed only for Phase 2.
 - The folder is a git repository on `main`, pushed to GitHub (`origin`, account `harsha-reddy123`, authenticated via `gh`). `.gitignore` covers secrets/`.env`, `node_modules/`, `target/`, `results/`, IDE files. Commit or push only when the owner asks.
+- **Commit attribution:** every commit is authored by `harsha-reddy123` only. Never add `Co-Authored-By`, `Claude-Session` or any other Claude attribution trailer to commits, and no "Generated with Claude Code" line in PRs. `.claude/settings.json` sets `attribution.commit` and `attribution.pr` to empty to enforce this; the owner approves every commit message.
 
 ## Commands (once M1 exists)
 
