@@ -24,6 +24,10 @@ target/
 # --- Evaluation output (DESIGN.md §4.9) ---
 results/
 
+# --- Personal study notes (local only) ---
+INTERVIEW_NOTES.txt
+PROJECT_EXPLAINED_SIMPLE.txt
+
 # --- IDEs / OS ---
 .idea/
 *.iml
