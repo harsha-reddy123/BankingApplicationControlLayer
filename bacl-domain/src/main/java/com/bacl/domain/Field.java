@@ -14,6 +14,10 @@ public record Field<T>(T value, Provenance provenance) {
         return new Field<>(value, Provenance.CUSTOMER_STATED);
     }
 
+    public static <T> Field<T> bankRecord(T value) {
+        return new Field<>(value, Provenance.BANK_RECORD);
+    }
+
     public static <T> Field<T> agentInferred(T value) {
         return new Field<>(value, Provenance.AGENT_INFERRED);
     }

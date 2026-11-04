@@ -10,7 +10,7 @@ A **benchmark for an AI-agent guardrail in banking**. A control layer sits betwe
 
 ## Status
 
-**M1 in progress.** Done: parent POM, `bacl-domain` records/enums with tests (tasks 1.1–1.4). Next: v2 domain update (`BANK_RECORD`, `IntentScope`/`CustomerIntent`, `requestedAtTurn`, plain `Field` payee/amount, `Payee.aliases`), then `BankGateway`, `InMemoryBank`, `BankGatewayContractTest` (1.5–1.7).
+**M1 in progress.** Done: parent POM, `bacl-domain` records/enums with tests (tasks 1.1–1.4), v2 domain update (1.4b: `BANK_RECORD`, `IntentScope`/`CustomerIntent`, `requestedAtTurn`, plain `Field` payee/amount, `Payee.aliases`). Next: `BankGateway`, `InMemoryBank`, `BankGatewayContractTest` (1.5–1.7).
 
 Scope boundaries to respect (DESIGN.md §1): the agent is assumed to act with its **own delegated, scoped credentials**, never the customer's password (A-1); every action through the control layer is agent-initiated (A-2). Off-channel actions such as call-centre calls are out of reach (L-1). All data is synthetic (L-2).
 
