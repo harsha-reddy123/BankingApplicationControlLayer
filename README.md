@@ -137,10 +137,8 @@ The LLM judge (from M5) reads `ANTHROPIC_API_KEY` from the environment or a git-
 
 | Document | What it covers |
 |---|---|
-| [`PROJECT_OVERVIEW.md`](PROJECT_OVERVIEW.md) | The *why*: problem statement, industry context, positioning |
-| [`DESIGN.md`](DESIGN.md) | The *how*: interfaces, decision pipeline, rule catalog, scenario format, metrics, Phase 2, ADRs |
-| [`PROJECT_EXPLAINED_SIMPLE.txt`](PROJECT_EXPLAINED_SIMPLE.txt) | Plain-language explanation and LLD concept map |
-| [`control-layer-proposal.pdf`](control-layer-proposal.pdf) | Original proposal |
+| [`control-layer-proposal.pdf`](control-layer-proposal.pdf) | Proposal (revision 2): industry landscape, scenario taxonomy, design principles, prior art |
+| [`autonomous-banking-agent-control-layer.pdf`](autonomous-banking-agent-control-layer.pdf) | Original proposal, first draft |
 
 ---
 

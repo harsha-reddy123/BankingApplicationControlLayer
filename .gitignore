@@ -28,6 +28,11 @@ results/
 INTERVIEW_NOTES.txt
 PROJECT_EXPLAINED_SIMPLE.txt
 
+# --- Local-only docs and Claude Code config ---
+*.md
+!README.md
+.claude/
+
 # --- IDEs / OS ---
 .idea/
 *.iml
